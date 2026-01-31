@@ -1,0 +1,19 @@
+{
+  "name": "express_002",
+  "version": "1.0.0",
+  "description": "Sistema de facturación con Express, PostgreSQL y Sequelize - Proyecto educativo",
+  "license": "ISC",
+  "author": "js",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-repositories.js",
+    "test:relations": "node test-relations.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.17.2",
+    "sequelize": "^6.37.7"
+  }
+}
